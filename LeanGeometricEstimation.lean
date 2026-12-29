@@ -3,3 +3,8 @@ import LeanGeometricEstimation.Planar
 import LeanGeometricEstimation.Level
 import LeanGeometricEstimation.Symmetry
 import LeanGeometricEstimation.Distortion
+import LeanGeometricEstimation.Conditioning
+import LeanGeometricEstimation.Stability
+import LeanGeometricEstimation.Covariance
+import LeanGeometricEstimation.Jacobian
+import LeanGeometricEstimation.Gate
