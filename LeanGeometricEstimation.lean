@@ -8,3 +8,4 @@ import LeanGeometricEstimation.Stability
 import LeanGeometricEstimation.Covariance
 import LeanGeometricEstimation.Jacobian
 import LeanGeometricEstimation.Gate
+import LeanGeometricEstimation.Correspondence

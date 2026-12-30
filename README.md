@@ -66,6 +66,13 @@ the camera and labelled: it is known which image belongs to which point.
   grows like `1 / |h|` (`level_edge_weak`). `gate_locally_stable` is the
   statement for the true, nonlinear projection.
 
+### Wrong correspondences
+
+`Correspondence.lean`: the corners of the outer frame taken for those of the opening fit without residual, in every picture, at the
+wrong distance (`size_confusion`, `size_confusion_frames`); so does a permutation by a symmetry (`relabel_fits`); mounting and attitude
+enter by their product (`mount_confusion`); repeating a picture determines nothing new (`repeat_injective_iff`); the error of
+Jacobians by finite differences (`difference_quotient_error`, `difference_quotient_unbounded`).
+
 ## What is not claimed
 
 - The table for the gate is to first order and for the head-on view.
