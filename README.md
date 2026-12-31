@@ -73,6 +73,11 @@ wrong distance (`size_confusion`, `size_confusion_frames`); so does a permutatio
 enter by their product (`mount_confusion`); repeating a picture determines nothing new (`repeat_injective_iff`); the error of
 Jacobians by finite differences (`difference_quotient_error`, `difference_quotient_unbounded`).
 
+`Association.lean`: landmarks taken for their neighbours in every view, by a camera that is off by the same `d` each time. It fits all views
+exactly if a landmark stands at `l + d` for every landmark `l` that was seen (`shifted_fits_iff`). So only which landmarks were seen counts, not how
+often (`repeated_view`); all of finitely many are enough (`all_seen_identifiable`), an even row without its end is not
+(`row_ambiguous`). The attitude is taken as known, and images as exact.
+
 ## What is not claimed
 
 - The table for the gate is to first order and for the head-on view.

@@ -9,3 +9,4 @@ import LeanGeometricEstimation.Covariance
 import LeanGeometricEstimation.Jacobian
 import LeanGeometricEstimation.Gate
 import LeanGeometricEstimation.Correspondence
+import LeanGeometricEstimation.Association
